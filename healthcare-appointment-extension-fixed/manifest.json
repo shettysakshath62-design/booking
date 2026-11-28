@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Health Appointment AI Assistant",
+  "version": "0.1.0",
+  "description": "Shows an appointment assistant on configured healthcare websites.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "action": {"default_popup": "popup.html", "default_title": "Health AI Assistant"},
+  "options_page": "options.html",
+  "content_scripts": [{"matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle"}]
+}
